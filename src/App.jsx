@@ -18,7 +18,7 @@ import { PROBLEMS, UI_COPY } from './data/assignmentData.js';
 
 export default function App() {
   const [lang, setLang] = useState(() => localStorage.getItem('route_assign_lang') || 'ar');
-  const [theme, setTheme] = useState(() => localStorage.getItem('route_assign_theme') || 'dark');
+  const [theme, setTheme] = useState(() => localStorage.getItem('route_assign_theme') || 'light');
   const [viewMode, setViewMode] = useState('workspace'); // 'workspace' | 'all'
   const [activeId, setActiveId] = useState(1);
   const [now, setNow] = useState(() => new Date());
